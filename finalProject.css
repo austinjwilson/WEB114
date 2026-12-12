@@ -1,0 +1,31 @@
+/* Austin Wilson Final Project 12/11/2026 */
+
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background-color: #111;
+    color: white;
+}
+
+img {
+    width: 500px;
+    height: 600px;
+    object-fit: cover;
+    border: 5px solid white;
+    border-radius: 10px;
+    margin-bottom: 5px;
+}
+
+button {
+    padding: 10px;
+    margin: 5px;
+    cursor: pointer;
+}
+
+h2{
+    background-color: #89CFF0;
+    color: black;
+    font-weight: bold;
+    width: 30vw;
+    margin: 0 auto;
+}
